@@ -25,9 +25,9 @@ footer{margin-top:48px;padding-top:18px;border-top:1px solid var(--line);color:#
 @media(max-width:620px){main{padding:18px 15px 42px}header{padding:26px 22px}.list{grid-template-columns:1fr}.pass{padding:15px}}
 </style>
 <style id="bw-pdf-print-style">
-.pdf-export{position:fixed;top:18px;right:24px;z-index:99999;display:inline-flex;align-items:center;gap:8px;padding:10px 15px;border:1px solid #c6a66a;border-radius:3px;background:#c6a66a;color:#111!important;font:700 11px/1.2 Inter,system-ui,sans-serif;letter-spacing:1px;text-decoration:none;cursor:pointer;box-shadow:0 3px 14px rgba(0,0,0,.22)}
+.pdf-export{position:fixed;top:18px;left:50%;right:auto;transform:translateX(-50%);z-index:99999;display:inline-flex;align-items:center;gap:8px;padding:10px 15px;border:1px solid #c6a66a;border-radius:3px;background:#c6a66a;color:#111!important;font:700 11px/1.2 Inter,system-ui,sans-serif;letter-spacing:1px;text-decoration:none;cursor:pointer;box-shadow:0 3px 14px rgba(0,0,0,.22)}
 .pdf-export:hover{background:#e0c58f}
-@media(max-width:600px){.pdf-export{top:10px;right:10px;padding:9px 11px;font-size:10px}}
+@media(max-width:600px){.pdf-export{top:10px;left:50%;right:auto;transform:translateX(-50%);padding:9px 11px;font-size:10px}}
 @media print{
  @page{size:A4;margin:14mm}
  html,body{background:#fff!important;color:#111!important}
