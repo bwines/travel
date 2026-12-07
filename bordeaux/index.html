@@ -17,14 +17,14 @@ main{max-width:1160px;margin:auto;padding:22px 26px 60px}.back{display:inline-bl
 .highlights{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.highlight{background:var(--panel);border:1px solid var(--line);padding:20px}.highlight .place{color:var(--gold);font-size:11px;font-weight:800;letter-spacing:1.6px;text-transform:uppercase}.highlight h3{font-size:23px;margin:9px 0}.highlight p{font-size:13px;color:#bcb8b0;line-height:1.7;margin:0}
 .feature{border:1px solid var(--gold);background:linear-gradient(120deg,#17130d,#101010 65%);padding:25px;display:grid;grid-template-columns:1fr 1.15fr;gap:22px;align-items:center}.feature h3{font-size:30px;margin:8px 0}.feature p{color:#c9c1b2;line-height:1.75;font-size:14px;margin:0}.feature .label{color:var(--gold);font-size:10px;font-weight:800;letter-spacing:2px;text-transform:uppercase}
 .route{display:grid;grid-template-columns:1fr 1fr;gap:10px}.route-card{background:var(--panel);border:1px solid var(--line);padding:20px}.route-card h3{font-size:22px;margin:0 0 10px}.route-card p{font-size:13px;color:#c4c0b8;line-height:1.75;margin:0}
-.photo-slot{min-height:170px;border:1px dashed #665438;background:linear-gradient(135deg,#171717,#211c14);display:flex;align-items:center;justify-content:center;text-align:center;padding:20px;color:#a99b80;font-size:12px;letter-spacing:1px;text-transform:uppercase}.photo-slot strong{display:block;color:var(--gold);font:22px Georgia,serif;letter-spacing:0;text-transform:none;margin-bottom:7px}
-.gallery{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:10px}.gallery .photo-slot{min-height:190px}
+
+
 .note{background:#17130d;border:1px solid #5b492d;padding:16px 18px;color:#d6c6a6;font-size:13px;line-height:1.7;margin-top:18px}
 .cta{margin-top:42px;padding:28px;border:1px solid var(--line);background:var(--panel);text-align:center}.cta h2{font-size:30px;margin:0 0 8px}.cta p{color:var(--muted);line-height:1.6}
 footer{margin-top:35px;padding-top:18px;border-top:1px solid var(--line);color:#777;font-size:11px;text-align:center}
 .pdf-export{position:fixed;top:18px;left:50%;transform:translateX(-50%);z-index:99999;padding:10px 15px;border:1px solid #c6a66a;border-radius:3px;background:#c6a66a;color:#111!important;font:700 11px/1.2 Inter,system-ui,sans-serif;letter-spacing:1px;cursor:pointer;box-shadow:0 3px 14px rgba(0,0,0,.22)}
 @media print{@page{size:A4;margin:14mm}html,body{background:#fff!important;color:#111!important}body,body *{color:#111!important;border-color:#ccc!important;box-shadow:none!important;text-shadow:none!important}body *{background-color:transparent!important}.pdf-export,.back{display:none!important}section,.highlight,.route-card,.feature,.fact{break-inside:avoid-page}h1,h2,h3{break-after:avoid-page}}
-@media(max-width:760px){main{padding:16px 16px 40px}.hero{min-height:370px;padding:24px}.facts{grid-template-columns:repeat(2,1fr)}.highlights,.route,.feature{grid-template-columns:1fr}.section h2{font-size:29px}.gallery{grid-template-columns:1fr 1fr}.gallery .photo-slot:first-child{grid-column:1/-1}.feature{padding:20px}}
+@media(max-width:760px){main{padding:16px 16px 40px}.hero{min-height:370px;padding:24px}.facts{grid-template-columns:repeat(2,1fr)}.highlights,.route,.feature{grid-template-columns:1fr}.section h2{font-size:29px}.feature{padding:20px}}
 @media(max-width:600px){.pdf-export{top:10px;padding:9px 11px;font-size:10px}}
 </style>
 </head>
@@ -49,21 +49,21 @@ footer{margin-top:35px;padding-top:18px;border-top:1px solid var(--line);color:#
 </div>
 </section>
 
-<section class="section"><div class="feature"><div><div class="label">Moment special · Margaux</div><h3>Prânz la Château Palmer</h3><p>Un prânz special la Château Palmer, în inima apelatiunii Margaux, va fi unul dintre momentele centrale ale călătoriei. Detaliile experienței și disponibilitatea vor fi confirmate în etapa de organizare.</p></div><div class="photo-slot"><div><strong>Château Palmer</strong>Fotografie de domeniu / prânz – de adăugat</div></div></div></section>
+<section class="section"><div class="feature"><div><div class="label">Moment special · Margaux</div><h3>Prânz la Château Palmer</h3><p>Un prânz special la Château Palmer, în inima apelatiunii Margaux, va fi unul dintre momentele centrale ale călătoriei. Detaliile experienței și disponibilitatea vor fi confirmate în etapa de organizare.</p></div></div></section>
 
 <section class="section"><div class="eyebrow">Atlantic · O zi în afara podgoriilor</div><h2>Arcachon &amp; Golful Atlanticului</h2><p class="section-lead">O zi dedicată Golfului Arcachon, cu peisaje maritime, sate pescărești și gastronomia locală. Itinerarul exact – inclusiv eventuală oprire la Dune du Pilat – va fi stabilit în funcție de ritmul grupului și de condițiile zilei.</p>
-<div class="gallery"><div class="photo-slot"><div><strong>Arcachon</strong>Fotografie de destinație – de adăugat</div></div><div class="photo-slot"><div><strong>Golful Arcachon</strong>Fotografie de coastă – de adăugat</div></div><div class="photo-slot"><div><strong>Dune du Pilat</strong>Fotografie de peisaj – de adăugat</div></div></div>
+<div class="gallery"></div>
 </section>
 
 <section class="section"><div class="eyebrow">Transport aerian · Lufthansa</div><h2>Zborurile către Bordeaux</h2><p class="section-lead">Joi, 8 aprilie 2027 · Timișoara – München – Bordeaux. Călătorie cu escală la München și o durată totală de 5h 40min.</p>
 <div class="route">
 <div class="route-card"><h3>08 aprilie · Timișoara → Bordeaux</h3><p><strong>06:05 · Timișoara (TSR)</strong><br>Traian Vuia · Terminal 2<br><br><strong>LH 4587</strong> · operat de Lufthansa City Airlines<br>Airbus A319 · Economy<br><br><strong>06:40 · München (MUC)</strong><br>Terminal 2<br><br>Escală la München: <strong>2h 10min</strong><br><br><strong>08:50 · München (MUC)</strong><br>Terminal 2<br><br><strong>LH 2258</strong> · operat de Lufthansa<br>Airbus A319 · Economy<br><br><strong>10:45 · Bordeaux (BOD)</strong><br>Mérignac</p></div>
-<div class="route-card"><h3>Detalii călătorie</h3><p><strong>Sosire la Bordeaux: 10:45</strong><br>Joi, 8 aprilie 2027<br><br><strong>Durată totală: 5h 40min</strong><br>O escală la München<br><br><strong>Bagaj conform tarifului Economy Light</strong><br>Condițiile exacte ale tarifului se verifică în rezervarea individuală.</p><div class="photo-slot" style="margin-top:15px"><div><strong>Lufthansa · Airbus</strong>Fotografiile zborurilor pot fi adăugate aici</div></div></div>
+<div class="route-card"><h3>Detalii călătorie</h3><p><strong>Sosire la Bordeaux: 10:45</strong><br>Joi, 8 aprilie 2027<br><br><strong>Durată totală: 5h 40min</strong><br>O escală la München<br><br><strong>Bagaj conform tarifului Economy Light</strong><br>Condițiile exacte ale tarifului se verifică în rezervarea individuală.</p></div>
 </div>
 </section>
 
 <section class="section"><div class="eyebrow">Cazare · 8–12 aprilie</div><h2>Patru nopți în Bordeaux-Mérignac</h2><div class="route">
-<div class="route-card"><h3>Bază de cazare · Mérignac</h3><p>Patru nopți de cazare în zona Bordeaux-Mérignac, cu acces convenabil către oraș și către regiunile viticole. Un singur hotel-bază pentru întreaga ședere, fără schimbări de cazare.</p><div class="photo-slot" style="margin-top:15px"><div><strong>Bordeaux-Mérignac</strong>Fotografie cazare – de adăugat</div></div></div>
+<div class="route-card"><h3>Bază de cazare · Mérignac</h3><p>Patru nopți de cazare în zona Bordeaux-Mérignac, cu acces convenabil către oraș și către regiunile viticole. Un singur hotel-bază pentru întreaga ședere, fără schimbări de cazare.</p></div>
 <div class="route-card"><h3>Programul șederii</h3><p><strong>Check-in: 8 aprilie</strong><br><strong>Check-out: 12 aprilie</strong><br><br>Explorarea regiunilor Médoc–Margaux, Saint-Émilion și Pessac-Léognan, precum și excursia de o zi la Arcachon, vor fi organizate în cele patru zile complete de program.</p></div>
 </div></section>
 
